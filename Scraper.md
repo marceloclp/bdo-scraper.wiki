@@ -7,7 +7,7 @@ const { Item, Recipe, LANGS } = require('bdo-scraper')
 
 async () => {
     // Scrape data for item 9233 in english
-    const itemData   = await Item(9233, LANGS.en)
+    const itemData = await Item(9233, LANGS.en)
 
     // Scrape data for recipe 122 in portuguese
     const recipeData = await Recipe(122, LANGS.pt)
