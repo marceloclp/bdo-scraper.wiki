@@ -31,13 +31,13 @@ MaterialGroup(1).then(data => console.log(data))
 ```
 
 ## Changing the Data Language
-By default, the Scraper will always return the data in english. However, this can be changed by passing a lang flag to the second parameter.
+By default, the Scraper will always return the data in english. However, this can be changed by passing a lang flag to the second parameter. This can be achieved easily by using the built-in enum.
 ```javascript
 // Don't forget to import the LANGS enumerator.
-const { Recipe, LANGS } = require('bdo-scraper')
+const { Recipe, Enums } = require('bdo-scraper')
 
 async () => {
-    const data = await Item(122, LANGS.pt)
+    const data = await Item(122, Enums.LANGS.pt)
 }
 ```
 
@@ -47,10 +47,10 @@ async () => {
 By default, the Scraper will request all available data, even if that means making extra requests. If the data is not necessary, then pass a `false` boolean to the third parameter.
 
 ```javascript
-const { Item } = require('bdo-scraper')
+const { Item, Enums } = require('bdo-scraper')
 async () => {
     // The third parameter should return false.
-    const data = await Item(9213, LANGS.en, false)
+    const data = await Item(9213, Enums.LANGS.en, false)
     console.log(data)
 }
 ```
